@@ -1,0 +1,47 @@
+body {
+  scroll-behavior: smooth;
+}
+
+/* Card */
+.card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 28px;
+}
+
+/* Titles */
+.section-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.section-text {
+  color: #cbd5f5;
+  line-height: 1.7;
+}
+
+/* Pills */
+.pill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  font-size: 14px;
+}
+
+/* Animation */
+.card {
+  animation: fadeUp 0.8s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
